@@ -14,9 +14,9 @@ To perform basic Git operations.
 
 \## Student Details
 
-Name: Your Full Name
+Name: John Chrispin Durai
 
-Register Number: Your Register Number
+Register Number: URK24CS1060
 
 
 
@@ -43,6 +43,18 @@ Register Number: Your Register Number
 \## Result
 
 Git operations were successfully performed.
+
+
+
+\## Feature Update
+
+This content was added using a separate Git branch.
+
+Branch Name: feature-update
+
+Purpose: To demonstrate Git branching.
+
+
 
 
 
